@@ -291,3 +291,17 @@ a { color: var(--green); }
 .passion-quote blockquote p { color: var(--white); max-width: none; font-size: 1.25rem; line-height: 1.6; font-style: italic; margin: 0 0 16px; }
 .passion-quote blockquote footer { color: var(--gold); font-weight: 700; }
 .passion-quote .pq-source { font-size: .78rem; color: rgba(255,255,255,.6); max-width: 720px; margin: 24px auto 0; }
+
+/* My Why */
+.my-why { background: var(--green-deep); padding: 56px 0; text-align: center; }
+.my-why h2 { color: var(--gold); margin: 0 0 24px; }
+.my-why-img { display: block; width: 100%; max-width: 1000px; height: auto; margin: 0 auto; border-radius: var(--radius); box-shadow: 0 10px 28px rgba(0,0,0,.35); }
+.my-why-text { display: none; }
+@media (max-width: 640px) {
+  .my-why-img { display: none; }
+  .my-why-text { display: block; color: var(--white); font-family: Georgia, "Times New Roman", serif; }
+  .my-why .my-why-text p { color: var(--white); font-size: 1.35rem; line-height: 1.45; margin: 0 auto 12px; max-width: 26ch; }
+  .my-why-text em { color: var(--gold); font-weight: 700; }
+  .my-why .my-why-text .my-why-sig { font-size: 1rem; margin-top: 24px; color: var(--gold-light); max-width: none; }
+  .my-why-text .my-why-sig span { font-style: italic; letter-spacing: .08em; }
+}
